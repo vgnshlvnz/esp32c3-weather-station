@@ -1,0 +1,4 @@
+__pycache__/
+fp-info-cache
+esp32c3-dht22-bme280-backups/
+*.pyc

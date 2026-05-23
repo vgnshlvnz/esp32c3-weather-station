@@ -1,0 +1,613 @@
+(kicad_sch (version 20221018) (host eeschema "7.0.0")
+
+  (uuid "11111111-1111-1111-1111-111111111111")
+
+  (title_block
+    (title "ESP32-C3 | DHT22 | BME280  —  Student Lab Board v1.0")
+    (company "")
+    (rev "1.0")
+    (date "2026-05-22")
+    (source "esp32c3-dht22-bme280.kicad_sch")
+  )
+
+  (lib_symbols
+    (symbol "ESP32_C3_SUPERMINI" (power_symbol false)
+      (in_bom yes) (on_board yes)
+      (property "Reference" "U1" (at 0 0 0) (id 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "ESP32-C3" (at 0 0 0) (id 1) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (at 0 0 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (at 0 0 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+      (symbol "ESP32_C3_SUPERMINI_0_1"
+        (rectangle (start -22.86 -15.24) (end 22.86 15.24)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+      )
+      (symbol "ESP32_C3_SUPERMINI_1_1"
+        (pin passive line (at -27.94 -10.16 0) (length 5.08)
+          (name "5V" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin passive line (at -27.94 -7.62 0) (length 5.08)
+          (name "3V3" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at -27.94 -5.08 0) (length 5.08)
+          (name "GND" (effects (font (size 1.016 1.016))))
+          (number "3" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 -10.16 180) (length 5.08)
+          (name "GPIO10" (effects (font (size 1.016 1.016))))
+          (number "10" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 12.7 180) (length 5.08)
+          (name "GPIO11" (effects (font (size 1.016 1.016))))
+          (number "11" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 15.24 180) (length 5.08)
+          (name "RST" (effects (font (size 1.016 1.016))))
+          (number "12" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 -12.7 180) (length 5.08)
+          (name "GPIO9" (effects (font (size 1.016 1.016))))
+          (number "13" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 -5.08 180) (length 5.08)
+          (name "GPIO8" (effects (font (size 1.016 1.016))))
+          (number "14" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 -2.54 180) (length 5.08)
+          (name "GPIO7" (effects (font (size 1.016 1.016))))
+          (number "15" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 0 180) (length 5.08)
+          (name "GPIO6" (effects (font (size 1.016 1.016))))
+          (number "16" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 2.54 180) (length 5.08)
+          (name "GPIO5" (effects (font (size 1.016 1.016))))
+          (number "17" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 5.08 180) (length 5.08)
+          (name "GPIO4" (effects (font (size 1.016 1.016))))
+          (number "18" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 27.94 7.62 180) (length 5.08)
+          (name "GPIO3" (effects (font (size 1.016 1.016))))
+          (number "19" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at -27.94 12.7 0) (length 5.08)
+          (name "GPIO0" (effects (font (size 1.016 1.016))))
+          (number "20" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at -27.94 15.24 0) (length 5.08)
+          (name "GPIO1" (effects (font (size 1.016 1.016))))
+          (number "21" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at -27.94 -12.7 0) (length 5.08)
+          (name "TX" (effects (font (size 1.016 1.016))))
+          (number "22" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at -27.94 10.16 0) (length 5.08)
+          (name "GPIO2" (effects (font (size 1.016 1.016))))
+          (number "23" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at -27.94 -15.24 0) (length 5.08)
+          (name "RX" (effects (font (size 1.016 1.016))))
+          (number "24" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "DHT22" (power_symbol false)
+      (in_bom yes) (on_board yes)
+      (property "Reference" "U2" (at 0 0 0) (id 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "DHT22" (at 0 0 0) (id 1) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (at 0 0 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (at 0 0 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+      (symbol "DHT22_0_1"
+        (rectangle (start -7.62 -7.62) (end 7.62 7.62)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+      )
+      (symbol "DHT22_1_1"
+        (pin power_in line (at -10.16 -2.54 0) (length 2.54)
+          (name "VCC" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 10.16 0 180) (length 2.54)
+          (name "DATA" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at -10.16 2.54 0) (length 2.54)
+          (name "GND" (effects (font (size 1.016 1.016))))
+          (number "4" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "BME280" (power_symbol false)
+      (in_bom yes) (on_board yes)
+      (property "Reference" "U3" (at 0 0 0) (id 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "BME280" (at 0 0 0) (id 1) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (at 0 0 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (at 0 0 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+      (symbol "BME280_0_1"
+        (rectangle (start -7.62 -7.62) (end 7.62 7.62)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+        (text "I2C" (at 0 0 0) (effects (font (size 2.032 2.032))))
+      )
+      (symbol "BME280_1_1"
+        (pin power_in line (at -10.16 -2.54 0) (length 2.54)
+          (name "VCC" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at -10.16 0 0) (length 2.54)
+          (name "GND" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+        (pin bidirectional line (at 10.16 -2.54 180) (length 2.54)
+          (name "SDA" (effects (font (size 1.016 1.016))))
+          (number "3" (effects (font (size 1.016 1.016))))
+        )
+        (pin input line (at 10.16 2.54 180) (length 2.54)
+          (name "SCL" (effects (font (size 1.016 1.016))))
+          (number "4" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "R" (power_symbol false)
+      (in_bom yes) (on_board yes)
+      (property "Reference" "R" (at 0 2.54 0) (id 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "R" (at 0 -2.54 0) (id 1) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (at 0 0 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (at 0 0 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle (start -3.81 -1.778) (end 3.81 1.778)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line (at -6.35 0 0) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin passive line (at 6.35 0 180) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "C" (power_symbol false)
+      (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0 2.54 0) (id 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "C" (at 0 -2.54 0) (id 1) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (at 0 0 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (at 0 0 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (rectangle (start -3.81 -2.54) (end 3.81 2.54)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+      )
+      (symbol "C_1_1"
+        (pin passive line (at -6.35 0 0) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin passive line (at 6.35 0 180) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "PWR_FLAG" (power_symbol true)
+      (in_bom false) (on_board false)
+      (property "Reference" "#FLG" (at 0 0 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Value" "PWR_FLAG" (at 0 0 0) (id 1) (effects (font (size 1.27 1.27))))
+      (symbol "PWR_FLAG_0_1"
+        (pin passive line (at 0 3.81 270) (length 3.81)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+
+    (symbol "GND" (power_symbol true)
+      (in_bom false) (on_board false)
+      (property "Reference" "#PWR" (at 0 0 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Value" "GND" (at 0 0 0) (id 1) (effects (font (size 1.27 1.27))))
+      (symbol "GND_0_1"
+        (pin power_in line (at 0 0 270) (length 0)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; U1  —  ESP32-C3 SuperMini  at (50.8, 55.88)
+  ;; Pin connection points (relative to symbol origin):
+  ;;   Pin  2 (3V3):  50.8 -22.86 = 27.94, 55.88 -7.62 = 48.26
+  ;;   Pin  3 (GND):  50.8 -22.86 = 27.94, 55.88 -5.08 = 50.80
+  ;;   Pin 14 (GPIO8): 50.8 +22.86 = 73.66, 55.88 -5.08 = 50.80
+  ;;   Pin 15 (GPIO7): 50.8 +22.86 = 73.66, 55.88 -2.54 = 53.34
+  ;;   Pin 16 (GPIO6): 50.8 +22.86 = 73.66, 55.88 +0.00 = 55.88
+  ;; ==============================================================
+  (symbol (lib_id "ESP32_C3_SUPERMINI") (at 50.8 55.88 0) (unit 1)
+    (property "Reference" "U1" (at 50.8 35.56 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "ESP32-C3" (at 50.8 38.1 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 50.8 55.88 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 50.8 55.88 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "2" (uuid "a2000000-0000-0000-0000-000000000002"))
+    (pin "3" (uuid "a3000000-0000-0000-0000-000000000003"))
+    (pin "14" (uuid "a1400000-0000-0000-0000-000000000014"))
+    (pin "15" (uuid "a1500000-0000-0000-0000-000000000015"))
+    (pin "16" (uuid "a1600000-0000-0000-0000-000000000016"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "U1") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; U2  —  DHT22  at (88.9, 55.88)
+  ;;   Pin  1 (VCC):  88.9 -7.62 = 81.28, 55.88 -2.54 = 53.34
+  ;;   Pin  2 (DATA): 88.9 +7.62 = 96.52, 55.88 +0.00 = 55.88
+  ;;   Pin  4 (GND):  88.9 -7.62 = 81.28, 55.88 +2.54 = 58.42
+  ;; ==============================================================
+  (symbol (lib_id "DHT22") (at 88.9 55.88 0) (unit 1)
+    (property "Reference" "U2" (at 88.9 38.1 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "DHT22" (at 88.9 40.64 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 88.9 55.88 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 88.9 55.88 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "b1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "b2000000-0000-0000-0000-000000000002"))
+    (pin "4" (uuid "b4000000-0000-0000-0000-000000000004"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "U2") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; U3  —  BME280  at (88.9, 91.44)
+  ;;   Pin  1 (VCC):  88.9 -7.62 = 81.28, 91.44 -2.54 = 88.90
+  ;;   Pin  2 (GND):  88.9 -7.62 = 81.28, 91.44 +0.00 = 91.44
+  ;;   Pin  3 (SDA):  88.9 +7.62 = 96.52, 91.44 -2.54 = 88.90
+  ;;   Pin  4 (SCL):  88.9 +7.62 = 96.52, 91.44 +2.54 = 93.98
+  ;; ==============================================================
+  (symbol (lib_id "BME280") (at 88.9 91.44 0) (unit 1)
+    (property "Reference" "U3" (at 88.9 73.66 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "BME280" (at 88.9 76.2 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 88.9 91.44 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 88.9 91.44 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "c1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "c2000000-0000-0000-0000-000000000002"))
+    (pin "3" (uuid "c3000000-0000-0000-0000-000000000003"))
+    (pin "4" (uuid "c4000000-0000-0000-0000-000000000004"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "U3") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; R1  —  10k DATA pull-up  at (73.66, 73.66)
+  ;;   Pin 1: 73.66 -3.81 = 69.85, 73.66
+  ;;   Pin 2: 73.66 +3.81 = 77.47, 73.66
+  ;; ==============================================================
+  (symbol (lib_id "R") (at 73.66 73.66 0) (unit 1)
+    (property "Reference" "R1" (at 73.66 68.58 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "10k" (at 73.66 63.5 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 73.66 73.66 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 73.66 73.66 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "d1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "d2000000-0000-0000-0000-000000000002"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "R1") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; R2  —  4k7 I2C_SDA pull-up  at (73.66, 91.44)
+  ;;   Pin 1: 69.85, 91.44
+  ;;   Pin 2: 77.47, 91.44
+  ;; ==============================================================
+  (symbol (lib_id "R") (at 73.66 91.44 0) (unit 1)
+    (property "Reference" "R2" (at 73.66 86.36 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "4k7" (at 73.66 81.28 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 73.66 91.44 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 73.66 91.44 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "e1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "e2000000-0000-0000-0000-000000000002"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "R2") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; R3  —  4k7 I2C_SCL pull-up  at (73.66, 109.22)
+  ;;   Pin 1: 69.85, 109.22
+  ;;   Pin 2: 77.47, 109.22
+  ;; ==============================================================
+  (symbol (lib_id "R") (at 73.66 109.22 0) (unit 1)
+    (property "Reference" "R3" (at 73.66 104.14 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "4k7" (at 73.66 99.06 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 73.66 109.22 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 73.66 109.22 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "f1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "f2000000-0000-0000-0000-000000000002"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "R3") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; C1  —  100 nF ESP32 decoupling  at (22.86, 73.66)
+  ;;   Pin 1: 22.86 -3.81 = 19.05, 73.66
+  ;;   Pin 2: 22.86 +3.81 = 26.67, 73.66
+  ;; ==============================================================
+  (symbol (lib_id "C") (at 22.86 73.66 0) (unit 1)
+    (property "Reference" "C1" (at 22.86 68.58 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "100nF" (at 22.86 63.5 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 22.86 73.66 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 22.86 73.66 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "g1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "g2000000-0000-0000-0000-000000000002"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "C1") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; C2  —  100 nF BME280 decoupling  at (101.6, 109.22)
+  ;;   Pin 1: 101.6 -3.81 = 97.79, 109.22
+  ;;   Pin 2: 101.6 +3.81 = 105.41, 109.22
+  ;; ==============================================================
+  (symbol (lib_id "C") (at 101.6 109.22 0) (unit 1)
+    (property "Reference" "C2" (at 101.6 104.14 0) (id 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "100nF" (at 101.6 99.06 0) (id 1) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 101.6 109.22 0) (id 2) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 101.6 109.22 0) (id 3) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "h1000000-0000-0000-0000-000000000001"))
+    (pin "2" (uuid "h2000000-0000-0000-0000-000000000002"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "C2") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ==============================================================
+  ;; WIRES  —  short stub from each pin to label junction
+  ;; ==============================================================
+
+  ;; ---- +3V3 net ----
+  ;; U1 pin 2 (3V3) tip: (27.94, 48.26)
+  (wire (pts (xy 27.94 48.26) (xy 20.32 48.26)) (stroke (width 0) (type default)) (uuid "w1000000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 20.32 48.26) (xy 20.32 73.66)) (stroke (width 0) (type default)) (uuid "w1000000-0002-0000-0000-000000000001"))
+  ;; C1 pin 1 tip: (19.05, 73.66) — same point as above
+  (wire (pts (xy 20.32 73.66) (xy 19.05 73.66)) (stroke (width 0) (type default)) (uuid "w1000000-0003-0000-0000-000000000001"))
+
+  ;; ---- GND net ----
+  ;; U1 pin 3 (GND) tip: (27.94, 50.80)
+  (wire (pts (xy 27.94 50.8) (xy 26.67 50.8)) (stroke (width 0) (type default)) (uuid "w2000000-0001-0000-0000-000000000001"))
+  ;; C1 pin 2 tip: (26.67, 73.66)
+  (wire (pts (xy 26.67 50.8) (xy 26.67 73.66)) (stroke (width 0) (type default)) (uuid "w2000000-0002-0000-0000-000000000001"))
+
+  ;; ---- DATA net ----
+  ;; U1 pin 14 (GPIO8) tip: (73.66, 50.80)
+  ;; R1 pin 2 tip: (77.47, 73.66) — the pull-up signal end
+  ;; R1 pin 1 (69.85, 73.66) is on +3V3 rail
+  (wire (pts (xy 73.66 50.8) (xy 73.66 73.66)) (stroke (width 0) (type default)) (uuid "w3000000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 73.66 73.66) (xy 77.47 73.66)) (stroke (width 0) (type default)) (uuid "w3000000-0002-0000-0000-000000000001"))
+  ;; R1 pin 2 → continue to DHT22 DATA
+  ;; DHT22 pin 2 tip: (96.52, 55.88)
+  (wire (pts (xy 77.47 73.66) (xy 96.52 73.66)) (stroke (width 0) (type default)) (uuid "w3000000-0003-0000-0000-000000000001"))
+  (wire (pts (xy 96.52 73.66) (xy 96.52 55.88)) (stroke (width 0) (type default)) (uuid "w3000000-0004-0000-0000-000000000001"))
+
+  ;; ---- I2C_SDA net ----
+  ;; U1 pin 16 (GPIO6) tip: (73.66, 55.88)
+  ;; R2 pin 1 → +3V3 rail, pin 2 → SDA bus
+  ;; R2 pin 1 tip: (69.85, 91.44)
+  (wire (pts (xy 73.66 55.88) (xy 73.66 91.44)) (stroke (width 0) (type default)) (uuid "w4000000-0001-0000-0000-000000000001"))
+
+  ;; ---- I2C_SCL net ----
+  ;; U1 pin 15 (GPIO7) tip: (73.66, 53.34)
+  ;; R3 pin 2 tip: (77.47, 109.22)
+  (wire (pts (xy 73.66 53.34) (xy 73.66 109.22)) (stroke (width 0) (type default)) (uuid "w5000000-0001-0000-0000-000000000001"))
+
+  ;; ---- +3V3 rail for pull-ups ---
+  (wire (pts (xy 69.85 73.66) (xy 60.96 73.66)) (stroke (width 0) (type default)) (uuid "w6000000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 73.66) (xy 60.96 91.44)) (stroke (width 0) (type default)) (uuid "w6000000-0002-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 91.44) (xy 69.85 91.44)) (stroke (width 0) (type default)) (uuid "w6000000-0003-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 91.44) (xy 60.96 109.22)) (stroke (width 0) (type default)) (uuid "w6000000-0004-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 109.22) (xy 69.85 109.22)) (stroke (width 0) (type default)) (uuid "w6000000-0005-0000-0000-000000000001"))
+
+  ;; ---- +3V3 to DHT22 VCC ----
+  ;; +3V3 tap at (60.96, 73.66) → bus to DHT22 VCC
+  ;; DHT22 VCC pin tip: (81.28, 53.34)
+  (wire (pts (xy 60.96 52.07) (xy 81.28 52.07)) (stroke (width 0) (type default)) (uuid "w7000000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 52.07) (xy 60.96 73.66)) (stroke (width 0) (type default)) (uuid "w7000000-0002-0000-0000-000000000001"))
+  (wire (pts (xy 81.28 52.07) (xy 81.28 53.34)) (stroke (width 0) (type default)) (uuid "w7000000-0003-0000-0000-000000000001"))
+
+  ;; ---- DHT22 GND ----
+  ;; DHT22 GND pin tip: (81.28, 58.42)
+  (wire (pts (xy 81.28 58.42) (xy 81.28 63.5)) (stroke (width 0) (type default)) (uuid "w8000000-0001-0000-0000-000000000001"))
+
+  ;; ---- +3V3 to BME280 VCC ----
+  ;; BME280 VCC pin tip: (81.28, 88.90)
+  (wire (pts (xy 60.96 94.49) (xy 81.28 94.49)) (stroke (width 0) (type default)) (uuid "w9000000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 60.96 94.49) (xy 60.96 91.44)) (stroke (width 0) (type default)) (uuid "w9000000-0002-0000-0000-000000000001"))
+  (wire (pts (xy 81.28 94.49) (xy 81.28 88.9)) (stroke (width 0) (type default)) (uuid "w9000000-0003-0000-0000-000000000001"))
+
+  ;; ---- BME280 GND ----
+  ;; BME280 GND pin tip: (81.28, 91.44)
+  (wire (pts (xy 81.28 91.44) (xy 81.28 96.52)) (stroke (width 0) (type default)) (uuid "w100000-0001-0000-0000-000000000001"))
+
+  ;; ---- I2C_SDA bus: U1.16 (73.66, 55.88) → R2 pin 2 → BME280 SDA (96.52, 88.9) ----
+  (wire (pts (xy 73.66 91.44) (xy 77.47 91.44)) (stroke (width 0) (type default)) (uuid "w110000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 77.47 91.44) (xy 96.52 91.44)) (stroke (width 0) (type default)) (uuid "w110000-0002-0000-0000-000000000001"))
+  (wire (pts (xy 96.52 91.44) (xy 96.52 88.9)) (stroke (width 0) (type default)) (uuid "w110000-0003-0000-0000-000000000001"))
+
+  ;; ---- I2C_SCL bus: R3 pin 2 → BME280 SCL ----
+  ;; R3 pin 2: (77.47, 109.22)
+  ;; BME280 SCL: (96.52, 93.98)
+  (wire (pts (xy 73.66 109.22) (xy 77.47 109.22)) (stroke (width 0) (type default)) (uuid "w120000-0001-0000-0000-000000000001"))
+  (wire (pts (xy 77.47 109.22) (xy 96.52 109.22)) (stroke (width 0) (type default)) (uuid "w120000-0002-0000-0000-000000000001"))
+  (wire (pts (xy 96.52 109.22) (xy 96.52 93.98)) (stroke (width 0) (type default)) (uuid "w120000-0003-0000-0000-000000000001"))
+
+  ;; ---- GND power symbols ----
+  (symbol (lib_id "GND") (at 81.28 63.5 0) (unit 1)
+    (property "Reference" "#PWR1" (at 81.28 66.04 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 81.28 66.04 0) (id 1) (effects (font (size 1.27 1.27))))
+    (pin "1" (uuid "q1000000-0000-0000-0000-000000000001"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "#PWR1") (unit 1)
+        )
+      )
+    )
+  )
+  (symbol (lib_id "GND") (at 81.28 96.52 0) (unit 1)
+    (property "Reference" "#PWR2" (at 81.28 99.06 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 81.28 99.06 0) (id 1) (effects (font (size 1.27 1.27))))
+    (pin "1" (uuid "q2000000-0000-0000-0000-000000000001"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "#PWR2") (unit 1)
+        )
+      )
+    )
+  )
+  (symbol (lib_id "GND") (at 26.67 76.2 0) (unit 1)
+    (property "Reference" "#PWR3" (at 26.67 78.74 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "GND" (at 26.67 78.74 0) (id 1) (effects (font (size 1.27 1.27))))
+    (pin "1" (uuid "q3000000-0000-0000-0000-000000000001"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "#PWR3") (unit 1)
+        )
+      )
+    )
+  )
+
+  ;; ---- C2: pin 1 (97.79, 109.22) and pin 2 (105.41, 109.22) ----
+  ;; already on same +3V3 rail
+
+  ;; ==============================================================
+  ;; POWER FLAGS (drive ERC)
+  ;; ==============================================================
+  (symbol (lib_id "PWR_FLAG") (at 20.32 44.45 0) (unit 1)
+    (property "Reference" "#FLG1" (at 20.32 39.37 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG" (at 20.32 36.83 0) (id 1) (effects (font (size 1.27 1.27))))
+    (pin "1" (uuid "p1000000-0000-0000-0000-000000000001"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "#FLG1") (unit 1)
+        )
+      )
+    )
+  )
+  (wire (pts (xy 20.32 44.45) (xy 20.32 48.26)) (stroke (width 0) (type default)) (uuid "wflg01-0000-0000-0000-000000000001"))
+
+  (symbol (lib_id "PWR_FLAG") (at 26.67 76.2 0) (unit 1)
+    (property "Reference" "#FLG2" (at 26.67 71.12 0) (id 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG" (at 26.67 68.58 0) (id 1) (effects (font (size 1.27 1.27))))
+    (pin "1" (uuid "p2000000-0000-0000-0000-000000000001"))
+    (instances
+      (project "esp32c3-dht22-bme280"
+        (path "/11111111-1111-1111-1111-111111111111"
+          (reference "#FLG2") (unit 1)
+        )
+      )
+    )
+  )
+  (wire (pts (xy 26.67 76.2) (xy 26.67 73.66)) (stroke (width 0) (type default)) (uuid "wflg02-0000-0000-0000-000000000001"))
+
+  ;; ==============================================================
+  ;; SHEET INSTANCES
+  ;; ==============================================================
+  (sheet_instances
+    (path "/11111111-1111-1111-1111-111111111111"
+      (page "1")
+    )
+  )
+
+  (symbol_instances
+    (path "/11111111-1111-1111-1111-111111111111/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+      (reference "U1") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
+      (reference "U2") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/cccccccc-cccc-cccc-cccc-cccccccccccc"
+      (reference "U3") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/dddddddd-dddd-dddd-dddd-dddddddddddd"
+      (reference "R1") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee"
+      (reference "R2") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/ffffffff-ffff-ffff-ffff-ffffffffffff"
+      (reference "R3") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/gggggggg-gggg-gggg-gggg-gggggggggggg"
+      (reference "C1") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/hhhhhhhh-hhhh-hhhh-hhhh-hhhhhhhhhhhh"
+      (reference "C2") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/iiiiiiii-iiii-iiii-iiii-iiiiiiiiiiii"
+      (reference "#FLG1") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/jjjjjjjj-jjjj-jjjj-jjjj-jjjjjjjjjjjj"
+      (reference "#FLG2") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/kkkkkkkk-kkkk-kkkk-kkkk-kkkkkkkkkkkk"
+      (reference "#PWR1") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/llllllll-llll-llll-llll-llllllllllll"
+      (reference "#PWR2") (unit 1)
+    )
+    (path "/11111111-1111-1111-1111-111111111111/mmmmmmmm-mmmm-mmmm-mmmm-mmmmmmmmmmmm"
+      (reference "#PWR3") (unit 1)
+    )
+  )
+)

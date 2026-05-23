@@ -1,0 +1,62 @@
+** Drc report for /home/vgnshlvnz/Documents/vgnshlvnzAI/weather-station/esp32c3-dht22-bme280.kicad_pcb **
+** Created on 2026-05-23 06:42:42 **
+
+** Found 15 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(12.0000 mm, 52.0000 mm): PCB Text 'DECOUPLING' on F.Silkscreen
+    @(12.0000 mm, 52.5000 mm): Reference 'C1'
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.0000 mm, 55.0000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(72.0000 mm, 52.0000 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(72.0000 mm, 24.0000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(62.0000 mm, 6.0000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(86.0000 mm, 6.0000 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(25.0000 mm, 32.0000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(82.0000 mm, 51.0000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(74.0000 mm, 6.0000 mm): Footprint R2
+[holes_co_located]: Drilled holes co-located
+    Local override; Severity: warning
+    @(70.5400 mm, 52.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(70.5400 mm, 52.0000 mm): PTH pad 2 [GND] of U3
+[holes_co_located]: Drilled holes co-located
+    Local override; Severity: warning
+    @(75.6200 mm, 23.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(75.6200 mm, 23.0000 mm): PTH pad 4 [GND] of U2
+[holes_co_located]: Drilled holes co-located
+    Local override; Severity: warning
+    @(70.5400 mm, 52.0000 mm): PTH pad 2 [GND] of U3
+    @(70.5400 mm, 52.0000 mm): Via [GND] on F.Cu - B.Cu
+[holes_co_located]: Drilled holes co-located
+    Local override; Severity: warning
+    @(75.6200 mm, 23.0000 mm): PTH pad 4 [GND] of U2
+    @(75.6200 mm, 23.0000 mm): Via [GND] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(0.0000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(1.0000 mm, 66.0000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(0.0000 mm, 6.0000 mm): Line on Edge.Cuts
+    @(1.0000 mm, 1.0000 mm): Line on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
